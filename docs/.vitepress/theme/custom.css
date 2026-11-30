@@ -1,0 +1,181 @@
+/* ------------------------------------------------------------------ */
+/*  Palette                                                            */
+/* ------------------------------------------------------------------ */
+:root {
+  --vp-c-brand-1: #8b5cf6;
+  --vp-c-brand-2: #7c4dee;
+  --vp-c-brand-3: #6d3fe0;
+  --vp-c-brand-soft: rgba(139, 92, 246, 0.16);
+
+  --camp-justice: #3b82f6;
+  --camp-villains: #ef4444;
+  --camp-legion: #a855f7;
+  --camp-neutre: #f59e0b;
+  --camp-lyoko: #22c55e;
+  --camp-solo: #c084fc;
+  --camp-xana: #f43f5e;
+
+  --vp-home-hero-name-color: transparent;
+  --vp-home-hero-name-background: linear-gradient(120deg, #8b5cf6 10%, #22d3ee 90%);
+  --vp-home-hero-image-background-image: linear-gradient(-45deg, #8b5cf6 40%, #22d3ee 60%);
+  --vp-home-hero-image-filter: blur(60px);
+}
+
+.dark {
+  --vp-c-bg: #0f1117;
+  --vp-c-bg-alt: #151823;
+  --vp-c-bg-elv: #1a1e2b;
+  --vp-c-bg-soft: #181c28;
+  --vp-c-divider: rgba(255, 255, 255, 0.08);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Typographie et contenu                                             */
+/* ------------------------------------------------------------------ */
+.vp-doc h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  background: linear-gradient(120deg, var(--vp-c-brand-1), #22d3ee);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  width: fit-content;
+}
+
+.vp-doc h2 {
+  border-top: none;
+  padding-top: 8px;
+  margin-top: 36px;
+}
+
+.vp-doc img {
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  margin: 18px 0;
+  max-width: 100%;
+  height: auto;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  border-collapse: separate;
+  border-spacing: 0;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.vp-doc th {
+  background: var(--vp-c-brand-soft);
+}
+
+.vp-doc tr {
+  background: transparent;
+}
+
+.vp-doc tr:nth-child(2n) {
+  background: var(--vp-c-bg-soft);
+}
+
+.vp-doc :not(pre) > code {
+  border-radius: 6px;
+}
+
+.custom-block {
+  border-radius: 12px;
+  border-width: 0 0 0 4px;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Badges de camp                                                     */
+/* ------------------------------------------------------------------ */
+.camp-pill {
+  --c: var(--vp-c-brand-1);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  line-height: 1.6;
+  color: var(--c);
+  background: color-mix(in srgb, var(--c) 14%, transparent);
+  border: 1px solid color-mix(in srgb, var(--c) 45%, transparent);
+  vertical-align: middle;
+  margin: 2px 0 6px;
+}
+
+.camp-pill.justice { --c: var(--camp-justice); }
+.camp-pill.villains { --c: var(--camp-villains); }
+.camp-pill.legion { --c: var(--camp-legion); }
+.camp-pill.neutre { --c: var(--camp-neutre); }
+.camp-pill.lyoko { --c: var(--camp-lyoko); }
+.camp-pill.solo { --c: var(--camp-solo); }
+.camp-pill.xana { --c: var(--camp-xana); }
+
+/* ------------------------------------------------------------------ */
+/*  Grille de rôles                                                    */
+/* ------------------------------------------------------------------ */
+.role-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 24px 0;
+}
+
+.role-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-1) !important;
+  font-weight: 600;
+  text-decoration: none !important;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.role-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--vp-c-brand-1);
+  box-shadow: 0 8px 24px rgba(139, 92, 246, 0.25);
+}
+
+.role-card__arrow {
+  color: var(--vp-c-brand-1);
+  transition: transform 0.18s ease;
+}
+
+.role-card:hover .role-card__arrow {
+  transform: translateX(4px);
+}
+
+/* ------------------------------------------------------------------ */
+/*  Page d'accueil                                                     */
+/* ------------------------------------------------------------------ */
+.VPFeature {
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.VPFeature:hover {
+  transform: translateY(-4px);
+  border-color: var(--vp-c-brand-1) !important;
+  box-shadow: 0 12px 32px rgba(139, 92, 246, 0.25);
+}
+
+.VPFeature .icon {
+  font-size: 28px;
+}
+
+.VPNavBar {
+  backdrop-filter: blur(10px);
+}
+
+/* Sidebar */
+.VPSidebarItem.level-0 > .item .text {
+  font-weight: 700;
+}
