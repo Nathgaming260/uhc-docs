@@ -38,4 +38,24 @@ features:
     details: Livre de la destinée, bague, Skidbladnir, tour… tout ce qui change le cours de la partie.
     link: /code-lyoko-uhc/item/
     linkText: Voir les items
+  - icon: 🕵️
+    title: Taupe Gun
+    details: Des taupes infiltrées sont désignées dans chaque équipe quand le PvP s'active. Sauront-elles rester discrètes ?
+    link: /taupe-gun/
+    linkText: Découvrir le mode
+  - icon: 🔀
+    title: Switch the Patrick
+    details: À intervalle régulier, des joueurs échangent réellement d'équipe. Plus rien n'est jamais acquis.
+    link: /switch-the-patrick/
+    linkText: Découvrir le mode
+  - icon: ⚠️
+    title: Règlement
+    details: Les règles à respecter sur le serveur, et les outils du staff pour les faire appliquer.
+    link: /reglement/
+    linkText: Lire le règlement
+  - icon: 🧰
+    title: Outils
+    details: Liste complète des commandes, et guide pour installer et configurer Mumble.
+    link: /outils/
+    linkText: Voir les outils
 ---

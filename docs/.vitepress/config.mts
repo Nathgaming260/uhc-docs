@@ -178,13 +178,45 @@ export default defineConfig({
 
     nav: [
       { text: 'Accueil', link: '/' },
-      { text: 'DC UHC', link: '/dc-uhc/', activeMatch: '/dc-uhc/' },
-      { text: 'Code Lyoko UHC', link: '/code-lyoko-uhc/', activeMatch: '/code-lyoko-uhc/' }
+      { text: '⚠️ Règlement', link: '/reglement/', activeMatch: '/reglement/' },
+      {
+        text: '🎮 Modes de jeu',
+        activeMatch: '/(dc-uhc|code-lyoko-uhc|taupe-gun|switch-the-patrick)/',
+        items: [
+          { text: 'DC UHC', link: '/dc-uhc/' },
+          { text: 'Code Lyoko UHC', link: '/code-lyoko-uhc/' },
+          { text: 'Taupe Gun', link: '/taupe-gun/' },
+          { text: 'Switch the Patrick', link: '/switch-the-patrick/' }
+        ]
+      },
+      {
+        text: '🧰 Outils',
+        activeMatch: '/outils/',
+        items: [
+          { text: 'Fonctionnalités et commandes', link: '/outils/commandes' },
+          { text: 'Télécharger et configurer Mumble', link: '/outils/mumble' }
+        ]
+      }
+    ],
+
+    socialLinks: [
+      { icon: 'discord', link: 'https://discord.gg/Tg45g29APx' }
     ],
 
     sidebar: {
       '/dc-uhc/': dcSidebar,
-      '/code-lyoko-uhc/': lyokoSidebar
+      '/code-lyoko-uhc/': lyokoSidebar,
+      '/outils/': [
+        {
+          text: '🧰 Outils',
+          link: '/outils/',
+          items: [
+            { text: 'Présentation', link: '/outils/' },
+            { text: 'Fonctionnalités et commandes', link: '/outils/commandes' },
+            { text: 'Télécharger et configurer Mumble', link: '/outils/mumble' }
+          ]
+        }
+      ]
     },
 
     search: {
